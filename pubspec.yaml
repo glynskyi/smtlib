@@ -1,0 +1,20 @@
+name: smtlib
+description: Build integer constraints in Dart, run Z3 or cvc5 with SMT-LIB, and check SAT models. Supports incremental sessions, timeouts and standalone scripts.
+version: 0.1.0
+repository: https://github.com/glynskyi/smtlib
+issue_tracker: https://github.com/glynskyi/smtlib/issues
+
+environment:
+  sdk: ^3.14.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.29.0
+  frontend_server_client: ^4.0.0
+
+topics:
+  - smt
+  - solver
+  - z3
+  - cvc5
+  - verification
